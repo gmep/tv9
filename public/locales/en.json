@@ -1,0 +1,16 @@
+{
+  "common": {
+    "title": "StreamHub TV",
+    "search": "Search",
+    "searchPlaceholder": "Movie name...",
+    "year": "Year",
+    "area": "Area",
+    "actor": "Actor",
+    "director": "Director",
+    "episode": "Episode",
+    "fav": "Favorite",
+    "history": "History",
+    "recommend": "Recommended",
+    "darkMode": "Dark Mode"
+  }
+}

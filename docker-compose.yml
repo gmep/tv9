@@ -1,0 +1,19 @@
+version: '3.8'
+services:
+  redis:
+    image: redis:7-alpine
+    container_name: sh-redis
+    restart: unless-stopped
+    ports: ["6379:6379"]
+
+  app:
+    build: .
+    container_name: sh-app
+    restart: unless-stopped
+    ports: ["3000:3000"]
+    depends_on: [redis]
+    environment:
+      REDIS_URL: redis://redis:6379
+      JWT_SECRET: ${JWT_SECRET}
+    volumes:
+      - ./config.json:/app/config.json:ro

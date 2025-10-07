@@ -1,0 +1,16 @@
+{
+  "common": {
+    "title": "StreamHub TV",
+    "search": "搜索",
+    "searchPlaceholder": "输入影片名称",
+    "year": "年份",
+    "area": "地区",
+    "actor": "主演",
+    "director": "导演",
+    "episode": "选集",
+    "fav": "收藏",
+    "history": "播放记录",
+    "recommend": "为你推荐",
+    "darkMode": "深色模式"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "name": "streamhub-tv",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "health": "curl -f http://localhost:3000/api/config || exit 1"
+  },
+  "dependencies": {
+    "@danmaku/danmaku": "^1.4.0",
+    "@ducanh2912/next-pwa": "^9.7.0",
+    "artplayer": "^5.1.0",
+    "axios": "^1.6.2",
+    "axios-retry": "^4.0.0",
+    "hls.js": "^1.5.0",
+    "ioredis": "^5.3.2",
+    "jsonwebtoken": "^9.0.2",
+    "lucide-react": "^0.360.0",
+    "next": "14.2.0",
+    "next-i18next": "^15.2.0",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "react-i18next": "^14.0.0",
+    "zustand": "^4.5.0"
+  },
+  "devDependencies": {
+    "@types/jsonwebtoken": "^9.0.5",
+    "@types/node": "20.11.0",
+    "@types/react": "18.3.0",
+    "@types/react-dom": "18.3.0",
+    "autoprefixer": "10.4.0",
+    "eslint": "8.57.0",
+    "eslint-config-next": "14.2.0",
+    "postcss": "8.4.0",
+    "tailwindcss": "3.4.0",
+    "typescript": "5.3.0"
+  }
+}
